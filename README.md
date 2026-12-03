@@ -28,3 +28,15 @@ flexibility.
 `tools.nix` handles the external tools (not currently included).
 
 `wezterm.nix` wires all of these parts together and exposes the executables.
+
+## Roadmap
+
+- [ ] Get tl types from my branch of teal-types
+- [ ] Translate wezterm.lua to wezterm.tl and delete wezterm.lua
+- [ ] add odenwald.toml to nix-generated config
+- [ ] decide which plugins I want and add them
+- [ ] add my own plugin (separate from wezterm-run.lua):
+  - [ ] translate to tl
+  - [ ] package as plugin here
+  - [ ] distribute in own repo
+  - [ ] include that repo here
